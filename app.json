@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Weather POC",
+    "slug": "expo-weather-python-backend",
+    "scheme": "weatherpoc",
+    "version": "1.0.0",
+    "platforms": ["ios", "android"],
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Show local weather + nearest stations."
+      }
+    },
+    "android": {
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"]
+    },
+    "experiments": { "typedRoutes": true }
+  }
+}
